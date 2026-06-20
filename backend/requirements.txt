@@ -1,0 +1,11 @@
+django>=5.0,<6
+django-cors-headers>=4.3,<5
+python-dotenv>=1.0,<2
+langchain>=0.3,<0.4
+langchain-core>=0.3,<0.4
+langchain-openai>=0.2,<0.4
+langchain-community>=0.3,<0.4
+langchain-text-splitters>=0.3,<0.4
+langgraph>=0.2,<2
+pinecone-client>=5.0,<6
+pypdf>=5.0,<6
